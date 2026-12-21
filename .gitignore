@@ -1,0 +1,9 @@
+build/
+*.o
+*.exe
+*.elf
+*.bin
+*.map
+.vscode/
+.idea/
+__pycache__/
